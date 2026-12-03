@@ -12,6 +12,8 @@ The Czech playwright Karel Capek is credited with coining the word "robot" in hi
 - You will be able to organize and document your work effectively to make a competitive portfolio and be able to handle a complex project in the future.
 
 ## Resources
+For additional source links on robot hardware, software, and simulation, see [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai), an English and Chinese resource guide.
+
 ### Recommended Textbooks:
 - Modern robotics: Mechanics, planning and control, Kevin Lynch and Frank Park, 2019, Cambridge University Press
 - Robotics, Vision and Control: Fundamental Algorithms in Python, Peter Corke, 2023, Springer Nature
